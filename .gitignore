@@ -1,0 +1,44 @@
+##################################
+# Terraform
+##################################
+
+# Terraform directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.backup
+
+# Crash logs
+crash.log
+
+# Terraform CLI config files
+.terraformrc
+terraform.rc
+
+##################################
+# Sensitive files (VERY IMPORTANT)
+##################################
+
+# Private keys
+*.pem
+*.key
+
+# Deploy keys
+app_github_deploy_key
+app_github_deploy_key.pub
+
+##################################
+# OS / Editor files
+##################################
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
